@@ -15,10 +15,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root{--bg:#fbfaf7;--section:#f3f1ea;--ink:#10222b;--body:#333d4b;--sub:#6b7684;--faint:#8b95a1;--blue:#191f28;--blue-dark:#191f28;--blue-bg:#f2f4f6;--line:#e5e8eb}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--body);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  body{margin:0;background:var(--bg);color:var(--body);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
   .wrap{max-width:680px;margin:0 auto;padding:56px 24px 80px}
   .brand{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600;color:var(--blue)}
   .brand .date{color:var(--faint);font-weight:400}
@@ -27,7 +28,7 @@
   .list{background:var(--section);border-radius:24px;padding:16px;margin:0 -16px}
   .item{background:#fff;border-radius:20px;padding:28px;margin:0 0 16px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
   .item:last-child{margin-bottom:0}
-  .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--blue-dark);background:var(--blue-bg);border-radius:999px;padding:4px 10px;margin-bottom:14px}
+  .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--blue-dark);background:var(--blue-bg);border-radius:999px;padding:4px 10px;margin-bottom:14px}
   .item h2{font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.4;color:var(--ink);margin:0 0 12px}
   .item ul{margin:0 0 16px;padding-left:18px}
   .item li{margin:6px 0}
@@ -45,14 +46,14 @@
   footer a{color:var(--sub);text-decoration:none}
   .thumb{margin:-28px -28px 20px;border-radius:20px 20px 0 0;overflow:hidden;background:var(--section)}
   .thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-  .thumb figcaption{font-size:12px;color:var(--faint);padding:8px 28px 0}
+  .thumb figcaption{font-size:13px;color:var(--faint);padding:8px 28px 0}
   .lead1{font-size:16px;font-weight:600;color:var(--ink);margin:0 0 12px}
   .diagram{background:var(--section);border-radius:16px;padding:20px;margin:0 0 16px}
   .diagram .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
   .diagram .row:last-child{border-bottom:none}
   .diagram .name{font-weight:700;color:var(--ink);font-size:15px}
   .diagram .desc{font-size:13px;color:var(--sub)}
-  .pill{font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px;white-space:nowrap}
+  .pill{font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;white-space:nowrap}
   .pill.on{color:#fff;background:#149a6c}
   .pill.off{color:var(--sub);background:#e5e8eb}
   .toc{background:var(--section);border-radius:20px;padding:22px 24px;margin:0 0 24px}
@@ -62,13 +63,13 @@
   .steps{display:flex;align-items:stretch;gap:8px;margin:0 0 16px}
   .step{flex:1;background:var(--section);border-radius:14px;padding:14px 12px;text-align:center}
   .step .n{font-size:20px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
-  .step .l{font-size:12px;color:var(--sub);margin-top:2px;line-height:1.45}
+  .step .l{font-size:13px;color:var(--sub);margin-top:2px;line-height:1.45}
   .arrow{align-self:center;color:var(--faint);font-weight:700}
   .ba{display:flex;gap:8px;margin:0 0 16px}
   .ba .col{flex:1;border-radius:14px;padding:16px}
   .ba .before{background:var(--section)}
   .ba .after{background:#e8ecf3;border:1.5px solid #14213d}
-  .ba .h{font-size:12px;font-weight:700;color:var(--sub);margin-bottom:6px}
+  .ba .h{font-size:13px;font-weight:700;color:var(--sub);margin-bottom:6px}
   .ba .after .h{color:#14213d}
   .ba .v{font-size:17px;font-weight:700;color:var(--ink);line-height:1.4}
   .ba .d{font-size:13px;color:var(--sub);margin-top:4px;line-height:1.5}
@@ -76,7 +77,7 @@
   .tag.reg{color:#14213d;background:#e8ecf3}
   .tag.dom{color:#3cb98a;background:#e8f8f0}
   .kw{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)}
-  .kw .t{font-size:12px;font-weight:700;color:var(--faint);letter-spacing:.06em;margin-bottom:10px}
+  .kw .t{font-size:13px;font-weight:700;color:var(--faint);letter-spacing:.06em;margin-bottom:10px}
   .kw .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   .chip{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--body);background:#fff}
   .chip.main{font-size:16px;font-weight:700;color:var(--ink);border-color:var(--ink);padding:7px 16px}
@@ -103,7 +104,7 @@
   .list{background:transparent;padding:0;margin:0}
   .item,.issue{border:1px solid #e7e2d6;box-shadow:none;border-radius:24px;padding:32px;margin-bottom:20px}
   .thumb{margin:-32px -32px 24px;border-radius:24px 24px 0 0}
-  .tag{background:transparent!important;padding:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .tag{background:transparent!important;padding:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
   .tag::before{content:"●";font-size:8px;margin-right:7px;vertical-align:2px;color:#149a6c}
   .item h2{font-size:24px;line-height:1.35;letter-spacing:-.02em}
   .lead1{font-size:16px;color:#3c424a;font-weight:500}
@@ -121,7 +122,7 @@
   .toc{background:#fff;border-radius:24px;box-shadow:0 6px 24px rgba(47,107,87,.06)}
   .item,.issue{border-radius:28px;box-shadow:0 8px 28px rgba(23,26,31,.05)}
   .thumb{border-radius:28px 28px 0 0}
-  .tag::before{content:"✿";font-size:12px;color:#3cb98a;vertical-align:0}
+  .tag::before{content:"✿";font-size:13px;color:#3cb98a;vertical-align:0}
   .toc a span{background:#e2f6ec;color:#149a6c;border-radius:999px;padding:2px 9px;margin-right:10px}
   .step{border-radius:18px}
   .diagram{border-radius:20px}
