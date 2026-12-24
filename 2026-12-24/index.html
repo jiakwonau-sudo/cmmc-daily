@@ -130,7 +130,12 @@
   .chip{background:#fbfaf7}
   .chip.main{background:#e2f6ec}
   .kw .t::before{content:"✦ ";color:#3cb98a}
-  footer{text-align:center;border-top:none;background:#fff;border:1px solid #e7e2d6;border-radius:24px;padding:22px}
+  footer{text-align:left;border-top:none;background:#fff;border:1px solid #e7e2d6;border-radius:24px;padding:22px}
+
+  .thumbwrap{position:relative}
+  .thumbwrap::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,18,16,.72),rgba(10,18,16,.18) 55%,transparent)}
+  .thumbtitle{position:absolute;left:24px;right:24px;bottom:18px;z-index:1;color:#fff;font-size:19px;text-align:left;font-weight:700;letter-spacing:-.02em;line-height:1.35;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -149,9 +154,9 @@
 
   <div class="list">
   <section class="item" id="item1">
-    <figure class="thumb"><img src="https://image.fnnews.com/resource/media/image/2026/12/22/202612221031361507_l.jpg" alt="그린광학 로고" loading="lazy"><figcaption>사진: 그린광학 · 파이낸셜뉴스</figcaption></figure>
+    <figure class="thumb"><div class="thumbwrap"><img src="https://image.fnnews.com/resource/media/image/2026/12/22/202612221031361507_l.jpg" alt="그린광학 로고" loading="lazy"><div class="thumbtitle">그린광학, CMMC 레벨1 자체평가 완료·SPRS 등록</div></div><figcaption>사진: 그린광학 · 파이낸셜뉴스</figcaption></figure>
     <span class="tag cmmc">CMMC</span>
-    <h2>그린광학, CMMC 레벨1 자체평가 완료·SPRS 등록</h2>
+    <h2 class="sr">그린광학, CMMC 레벨1 자체평가 완료·SPRS 등록</h2>
     <p class="lead1">국내 부품업체가 레벨1 확보를 공개하기 시작했습니다.</p>
     <div class="steps" role="img" aria-label="자체평가 15개 항목 이행, SPRS 등록, 최종 적합 지위 확보">
       <div class="step"><div class="n">15개</div><div class="l">레벨1 기본 보안 항목 자체평가</div></div>
@@ -171,9 +176,9 @@
   </section>
 
   <section class="item" id="item2">
-    <figure class="thumb"><img src="https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122301495449642_1.jpg" alt="F-35A 전투기" loading="lazy"><figcaption>사진: 공군 제공 · 머니투데이</figcaption></figure>
+    <figure class="thumb"><div class="thumbwrap"><img src="https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122301495449642_1.jpg" alt="F-35A 전투기" loading="lazy"><div class="thumbtitle">미, 한국 등 동맹국 ITAR 재수출 면제 '구성품→부품' 확대</div></div><figcaption>사진: 공군 제공 · 머니투데이</figcaption></figure>
     <span class="tag reg">방산 규제</span>
-    <h2>미, 한국 등 동맹국 ITAR 재수출 면제 '구성품→부품' 확대</h2>
+    <h2 class="sr">미, 한국 등 동맹국 ITAR 재수출 면제 '구성품→부품' 확대</h2>
     <p class="lead1">미국산 부품이 들어간 물자의 이동이 가벼워집니다. 단, 통보 의무는 남습니다.</p>
     <div class="ba" role="img" aria-label="면제 범위가 구성품에서 부품까지 확대, 2027년 2월 22일 시행">
       <div class="col before"><div class="h">지금</div><div class="v">구성품까지</div><div class="d">미국산 구성품이 들어간 외국산 물자</div></div>
