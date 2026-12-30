@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMMC 개혁 결정, 해 넘겨 — CMMC·방산·사이버보안 데일리 2026-12-30</title>
+<meta name="description" content="CMMC 개혁 검토 끝났지만 결정 미발표 · 한화시스템 국방AI 233억원 개발 착수 · CISA 악용 취약점 4건 추가">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CMMC·방산·사이버보안 데일리">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="CMMC 개혁 검토는 끝났는데, 결정은 아직 없습니다">
+<meta property="og:description" content="한화시스템, 233억원 규모 자율전투 AI 개발 착수 · CISA, 실제 악용 중인 취약점 4건 긴급 목록 추가">
+<meta property="og:url" content="https://jiakwonau-sudo.github.io/cmmc-daily/2026-12-30/">
+<meta property="og:image" content="https://jiakwonau-sudo.github.io/cmmc-daily/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{--bg:#fbfaf7;--section:#f3f1ea;--ink:#10222b;--body:#333d4b;--sub:#6b7684;--faint:#8b95a1;--blue:#191f28;--blue-dark:#191f28;--blue-bg:#f2f4f6;--line:#e5e8eb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--body);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:56px 24px 80px}
+  .brand{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600;color:var(--blue)}
+  .brand .date{color:var(--faint);font-weight:400}
+  h1{font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1.25;color:var(--ink);margin:28px 0 12px}
+  .lede{font-size:17px;color:var(--sub);margin:0 0 40px}
+  .list{background:var(--section);border-radius:24px;padding:16px;margin:0 -16px}
+  .item{background:#fff;border-radius:20px;padding:28px;margin:0 0 16px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+  .item:last-child{margin-bottom:0}
+  .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--blue-dark);background:var(--blue-bg);border-radius:999px;padding:4px 10px;margin-bottom:14px}
+  .item h2{font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.4;color:var(--ink);margin:0 0 12px}
+  .item ul{margin:0 0 16px;padding-left:18px}
+  .item li{margin:6px 0}
+  .why{margin:16px 0 0;font-size:15px}
+  .why b{color:var(--ink)}
+  .check{font-size:14px;color:var(--sub);margin:10px 0 0}
+  .src{font-size:13px;color:var(--faint);margin:18px 0 0}
+  .src a{color:var(--blue);text-decoration:none;font-weight:600}
+  .issue{display:block;background:#fff;border-radius:20px;padding:28px;margin:0 0 16px;box-shadow:0 2px 12px rgba(0,0,0,.04);color:inherit;text-decoration:none}
+  .issue:last-child{margin-bottom:0}
+  .issue .d{font-size:13px;font-weight:600;color:var(--blue)}
+  .issue h2{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.4;color:var(--ink);margin:8px 0 6px}
+  .issue p{margin:0;color:var(--sub);font-size:14px}
+  footer{margin-top:48px;border-top:1px solid var(--line);padding-top:20px;font-size:13px;color:var(--faint);line-height:1.7}
+  footer a{color:var(--sub);text-decoration:none}
+  .thumb{margin:-28px -28px 20px;border-radius:20px 20px 0 0;overflow:hidden;background:var(--section)}
+  .thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+  .thumb figcaption{font-size:13px;color:var(--faint);padding:8px 28px 0}
+  .lead1{font-size:16px;font-weight:600;color:var(--ink);margin:0 0 12px}
+  .diagram{background:var(--section);border-radius:16px;padding:20px;margin:0 0 16px}
+  .diagram .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+  .diagram .row:last-child{border-bottom:none}
+  .diagram .name{font-weight:700;color:var(--ink);font-size:15px}
+  .diagram .desc{font-size:13px;color:var(--sub)}
+  .pill{font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;white-space:nowrap}
+  .pill.on{color:#fff;background:#149a6c}
+  .pill.off{color:var(--sub);background:#e5e8eb}
+  .toc{background:var(--section);border-radius:20px;padding:22px 24px;margin:0 0 24px}
+  .toc .t{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:10px}
+  .toc a{display:flex;gap:12px;align-items:baseline;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:7px 0;line-height:1.45}
+  .toc a span{color:var(--faint);font-size:13px;font-weight:700}
+  .steps{display:flex;align-items:stretch;gap:8px;margin:0 0 16px}
+  .step{flex:1;background:var(--section);border-radius:14px;padding:14px 12px;text-align:center}
+  .step .n{font-size:20px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+  .step .l{font-size:13px;color:var(--sub);margin-top:2px;line-height:1.45}
+  .arrow{align-self:center;color:var(--faint);font-weight:700}
+  .ba{display:flex;gap:8px;margin:0 0 16px}
+  .ba .col{flex:1;border-radius:14px;padding:16px}
+  .ba .before{background:var(--section)}
+  .ba .after{background:#e8ecf3;border:1.5px solid #14213d}
+  .ba .h{font-size:13px;font-weight:700;color:var(--sub);margin-bottom:6px}
+  .ba .after .h{color:#14213d}
+  .ba .v{font-size:17px;font-weight:700;color:var(--ink);line-height:1.4}
+  .ba .d{font-size:13px;color:var(--sub);margin-top:4px;line-height:1.5}
+  .tag.cmmc{color:#149a6c;background:#e2f6ec}
+  .tag.reg{color:#14213d;background:#e8ecf3}
+  .tag.dom{color:#3cb98a;background:#e8f8f0}
+  .kw{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+  .kw .t{font-size:13px;font-weight:700;color:var(--faint);letter-spacing:.06em;margin-bottom:10px}
+  .kw .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--body);background:#fff}
+  .chip.main{font-size:16px;font-weight:700;color:var(--ink);border-color:var(--ink);padding:7px 16px}
+  .chip.mid{font-size:14px;font-weight:600;color:var(--ink)}
+  /* gold accent */
+  .toc a span{color:#149a6c}
+  .toc .t{color:#149a6c}
+  .kw .t{color:#149a6c}
+  .brand{border-bottom:2px solid #149a6c;padding-bottom:14px}
+  .chip.main{border-color:#149a6c;color:#149a6c}
+  @media(max-width:560px){.wrap{padding:40px 20px 64px}h1{font-size:32px}.list{margin:0 -8px;padding:12px}.item,.issue{padding:24px}.thumb{margin:-24px -24px 18px}.thumb figcaption{padding:8px 24px 0}}
+
+  /* polish 2026-12-24 */
+  body{background:#faf9f6}
+  .wrap{padding-top:64px}
+  .brand{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#149a6c;border-bottom:1px solid #e7e2d6;padding-bottom:16px}
+  .brand .date{letter-spacing:0;text-transform:none}
+  h1{font-size:44px;line-height:1.18;letter-spacing:-.03em;color:#171a1f;margin:36px 0 14px}
+  .lede{font-size:16px;color:#7a7f87;margin-bottom:36px}
+  .toc{background:transparent;border:1px solid #e7e2d6;border-radius:20px;padding:22px 24px}
+  .toc .t{color:#149a6c;letter-spacing:.08em}
+  .toc a{border-top:1px solid #efece3;padding:10px 0;font-size:15px}
+  .toc a:first-of-type{border-top:none}
+  .list{background:transparent;padding:0;margin:0}
+  .item,.issue{border:1px solid #e7e2d6;box-shadow:none;border-radius:24px;padding:32px;margin-bottom:20px}
+  .thumb{margin:-32px -32px 24px;border-radius:24px 24px 0 0}
+  .tag{background:transparent!important;padding:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+  .tag::before{content:"●";font-size:8px;margin-right:7px;vertical-align:2px;color:#149a6c}
+  .item h2{font-size:24px;line-height:1.35;letter-spacing:-.02em}
+  .lead1{font-size:16px;color:#3c424a;font-weight:500}
+  .step,.diagram,.ba .before{background:#f6f4ee}
+  .ba .after{background:#eef1f7}
+  .kw{border-top:1px solid #efece3}
+  .chip{border-color:#e7e2d6;color:#5b6169}
+  .chip.main{border-color:#149a6c;color:#149a6c}
+  footer{border-top:1px solid #e7e2d6}
+
+  /* cute polish 2026-12-24 */
+  body{background:#faf9f6;background-image:radial-gradient(#e9e4d8 1px,transparent 1px);background-size:22px 22px}
+  .wrap{max-width:700px}
+  .brand{border-bottom:none;background:#fff;border:1px solid #e7e2d6;border-radius:999px;padding:12px 20px}
+  .toc{background:#fff;border-radius:24px;box-shadow:0 6px 24px rgba(47,107,87,.06)}
+  .item,.issue{border-radius:28px;box-shadow:0 8px 28px rgba(23,26,31,.05)}
+  .thumb{border-radius:28px 28px 0 0}
+  .tag::before{content:"✿";font-size:13px;color:#3cb98a;vertical-align:0}
+  .toc a span{background:#e2f6ec;color:#149a6c;border-radius:999px;padding:2px 9px;margin-right:10px}
+  .step{border-radius:18px}
+  .diagram{border-radius:20px}
+  .ba .col{border-radius:18px}
+  .chip{background:#fbfaf7}
+  .chip.main{background:#e2f6ec}
+  .kw .t::before{content:"✦ ";color:#3cb98a}
+  footer{text-align:left;border-top:none;background:#fff;border:1px solid #e7e2d6;border-radius:24px;padding:22px}
+
+  .thumbwrap{position:relative}
+  .thumbwrap::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,18,16,.72),rgba(10,18,16,.18) 55%,transparent)}
+  .thumbtitle{position:absolute;left:24px;right:24px;bottom:18px;z-index:1;color:#fff;font-size:19px;text-align:left;font-weight:700;letter-spacing:-.02em;line-height:1.35;text-shadow:0 1px 8px rgba(0,0,0,.35);background:rgba(10,18,16,.55);border-radius:14px;padding:10px 14px;backdrop-filter:blur(2px)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span>CMMC·방산·사이버보안 데일리</span><span class="date">2026-12-30 · 평일 발행</span></div>
+  <div style="font-size:14px;font-weight:700;letter-spacing:.08em;color:#7a7f87;margin:36px 0 -18px">오늘의 주요</div>
+  <h1><span style="color:#149a6c">CMMC</span><br><span style="color:#1b2a4a">방산·사이버보안 소식</span></h1>
+  <p class="lede">미국 방산 공급망 보안(CMMC)과 수출통제, 국내 방산, 사이버보안 소식을 평일 아침 세 건으로 추립니다. 공개 뉴스만 다루며, 원문 링크를 함께 둡니다.</p>
+
+  <nav class="toc">
+    <div class="t">오늘 세 줄</div>
+    <a href="#item1"><span>01</span>CMMC 개혁 검토는 끝났는데, 결정은 아직 없습니다</a>
+    <a href="#item2"><span>02</span>한화시스템, 233억원 규모 자율전투 AI 개발 착수</a>
+    <a href="#item3"><span>03</span>CISA, 실제 악용 중인 취약점 4건 긴급 목록에 추가</a>
+  </nav>
+
+  <div class="list">
+  <section class="item" id="item1">
+    <div class="diagram" role="img" aria-label="CMMC 개혁 일정 상태: 60일 검토 종료, 11월 30일 결정 약속 경과, 다음 타운홀 1월 26일">
+      <div class="row"><div><div class="name">개혁 태스크포스 60일 검토</div><div class="desc">7월 13일 중단과 함께 시작, 9월 종료 예정</div></div><span class="pill on">검토 종료</span></div>
+      <div class="row"><div><div class="name">11월 30일 결정 약속</div><div class="desc">의회에 전한 것으로 알려진 시점, 발표 없이 경과</div></div><span class="pill off">발표 없음</span></div>
+      <div class="row"><div><div class="name">다음 CMMC 타운홀</div><div class="desc">인증 생태계 주관 기관이 1월 26일로 예고</div></div><span class="pill off">1월 26일</span></div>
+    </div>
+    <span class="tag cmmc">CMMC</span>
+    <h2>CMMC 개혁 검토는 끝났는데, 결정은 아직 없습니다</h2>
+    <p class="lead1">해가 바뀌어도 Phase 2 재개일은 없습니다. 지금 유효한 의무만 그대로입니다.</p>
+    <div class="steps" role="img" aria-label="검토 60일, 결정 발표 없음, 12월 24일 사이버전략 요약본에 CMMC 언급 없음">
+      <div class="step"><div class="n">60일</div><div class="l">개혁 태스크포스 검토 기간</div></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">미발표</div><div class="l">검토 결과와 재개일</div></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">12월 24일</div><div class="l">사이버전략 요약본 공개, CMMC 언급 없음</div></div>
+    </div>
+    <ul>
+      <li>미 국방부는 7월 13일 CMMC Phase 2(제3자 인증)를 중단하고 60일 개혁 검토를 시작했습니다. 검토는 끝난 것으로 알려졌지만 결과와 재개일은 연말까지 공개되지 않았습니다.</li>
+      <li>12월 24일 공개된 국방부 2026 사이버전략 비공개 해제 요약본에도 CMMC나 공급망 인증에 대한 언급은 없었습니다. 전략의 무게는 AI와 민간 역량 활용 쪽에 실렸습니다.</li>
+      <li>중단된 것은 제3자 인증 요구뿐입니다. 레벨1·레벨2 자체평가, SPRS 등록, 매년 확약(affirmation), 사고 발생 시 72시간 신고 의무는 그대로 유효합니다.</li>
+    </ul>
+    <p class="why"><b>왜 중요한가요</b> — 결정이 늦어질수록 "기다리면 없어질 제도"라는 기대도 커지지만, 근거는 없습니다. 프로그램 규칙(32 CFR Part 170)은 폐지되지 않았고, 자체평가 의무는 계약 조건으로 계속 들어갑니다.</p>
+    <p class="check">확인 포인트: 연초 계획에 자체평가 갱신 일정과 SPRS 확약 기한을 먼저 넣으세요. 1월 26일 타운홀에서 방향이 나올 수 있으니 그때 다시 확인하면 됩니다.</p>
+    <div class="kw"><div class="t">핵심 키워드</div><div class="chips"><span class="chip main">개혁 결정 미발표</span><span class="chip mid">Phase 2 중단 유지</span><span class="chip mid">1월 26일 타운홀</span><span class="chip">자체평가 유효</span><span class="chip">SPRS 확약</span><span class="chip">사이버전략 2026</span></div></div>
+    <p class="src">출처: The Vault Brief 2026-12-28 · <a href="https://www.ntelsec.com/newsletter/2026-12-28-review-finished-decision-pending">원문 보기 · The Vault Brief ›</a></p>
+  </section>
+
+  <section class="item" id="item2">
+    <div class="diagram" role="img" aria-label="자율전투 AI 개발 사업 구성: 한화시스템 체계종합, 한화에어로스페이스와 KAIST 참여, 2030년 5월까지">
+      <div class="row"><div><div class="name">한화시스템</div><div class="desc">체계종합, LLM 기반 AI 에이전트</div></div><span class="pill on">주관</span></div>
+      <div class="row"><div><div class="name">한화에어로스페이스 · KAIST</div><div class="desc">무인체계와 피지컬 AI 기술 협력</div></div><span class="pill off">참여</span></div>
+      <div class="row"><div><div class="name">국방기술진흥연구소</div><div class="desc">핵심기술 과제 기획</div></div><span class="pill off">기획</span></div>
+    </div>
+    <span class="tag reg">국내 방산</span>
+    <h2>한화시스템, 233억원 규모 자율전투 AI 개발 착수</h2>
+    <p class="lead1">사람의 일상 언어를 무인 차량과 드론이 이해하고 함께 움직이는 기술입니다.</p>
+    <div class="steps" role="img" aria-label="사업 규모 233억원, 개발 기간 2030년 5월까지, 통신 차단 상황에서도 자율 협력">
+      <div class="step"><div class="n">233억원</div><div class="l">사업 총규모 (부가세 포함)</div></div>
+      <div class="step"><div class="n">2030년 5월</div><div class="l">핵심기술 개발 완료 목표</div></div>
+      <div class="step"><div class="n">통신 차단</div><div class="l">끊겨도 스스로 협력하는 탑재형 AI</div></div>
+    </div>
+    <ul>
+      <li>한화시스템은 12월 29일 국방기술진흥연구소가 기획한 'LLM 기반 자율전투체계 AI 에이전트 기술개발' 과제 협약을 맺었다고 밝혔습니다. 총사업비는 약 233억원입니다.</li>
+      <li>한화시스템이 체계종합을 맡고 한화에어로스페이스와 KAIST가 참여해 2030년 5월까지 핵심 기술을 개발합니다. 자연어 명령 인식과 환경 인식을 갖춘 AI 에이전트, 무인체계 제어를 위한 피지컬 AI가 핵심입니다.</li>
+      <li>통신이 차단된 상황에서도 무인체계가 스스로 판단해 협력할 수 있도록 탑재형 AI도 함께 개발합니다.</li>
+    </ul>
+    <p class="why"><b>왜 중요한가요</b> — 무인체계 경쟁이 플랫폼 대수에서 소프트웨어와 AI로 옮겨 가고 있습니다. 이런 대형 체계 사업은 전자·통신·소프트웨어 협력업체까지 일감이 이어지는 구조입니다.</p>
+    <p class="check">확인 포인트: 양산 계약이 아니라 핵심기술 연구개발 과제입니다. 매출 반영 시점과 후속 양산 여부는 별도로 봐야 합니다.</p>
+    <div class="kw"><div class="t">핵심 키워드</div><div class="chips"><span class="chip main">자율전투 AI</span><span class="chip mid">233억원</span><span class="chip mid">2030년 5월</span><span class="chip">한화시스템</span><span class="chip">KAIST</span><span class="chip">피지컬 AI</span></div></div>
+    <p class="src">출처: 매일경제 2026-12-29 · <a href="https://www.mk.co.kr/news/business/12245293">원문 보기 · 매일경제 ›</a></p>
+  </section>
+
+  <section class="item" id="item3">
+    <div class="diagram" role="img" aria-label="CISA가 실제 악용이 확인된 취약점 4건을 긴급 목록에 추가, 산업용 컨트롤러 약한 자격증명 포함, 연방기관 시정 기한 1월 1일">
+      <div class="row"><div><div class="name">CAREL boss 컨트롤러</div><div class="desc">산업·설비 제어 장비, 예측 가능한 관리자 자격증명 · CVE-2026-149358</div></div><span class="pill off">악용 확인</span></div>
+      <div class="row"><div><div class="name">GLPI 자산관리 시스템</div><div class="desc">본체와 플러그인 코드 실행 등 2건 · CVE-2026-52728 외</div></div><span class="pill off">악용 확인</span></div>
+      <div class="row"><div><div class="name">Nu.Validator</div><div class="desc">웹 검사 서비스 원격 코드 실행 · CVE-2026-161211</div></div><span class="pill off">악용 확인</span></div>
+    </div>
+    <span class="tag dom">사이버보안</span>
+    <h2>CISA, 실제 악용 중인 취약점 4건 긴급 목록에 추가</h2>
+    <p class="lead1">공장 설비를 제어하는 장비의 관리자 비밀번호 문제가 포함됐습니다.</p>
+    <div class="steps" role="img" aria-label="취약점 4건 추가, 연방기관 시정 기한 1월 1일, 패치 전 침해 여부 확인">
+      <div class="step"><div class="n">4건</div><div class="l">12월 29일 긴급 목록(KEV)에 추가</div></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">1월 1일</div><div class="l">미 연방기관 시정 기한</div></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">침해 확인</div><div class="l">패치 전 이미 뚫렸는지 점검</div></div>
+    </div>
+    <ul>
+      <li>미국 사이버보안·인프라보안국(CISA)은 12월 29일 실제 악용 증거가 있는 취약점 4건을 알려진 악용 취약점 목록(KEV)에 추가했습니다.</li>
+      <li>눈에 띄는 것은 냉난방·설비 제어에 쓰이는 CAREL boss 컨트롤러의 취약점입니다. 내장된 관리자 계정의 자격증명을 예측할 수 있어, 외부에 노출된 장비는 그대로 장악될 수 있습니다.</li>
+      <li>미 연방기관은 1월 1일까지 시정해야 하며, 네 건 모두 패치 전에 이미 침해됐는지 확인하는 절차가 요구됩니다. 랜섬웨어 사용 여부는 확인되지 않았습니다.</li>
+    </ul>
+    <p class="why"><b>왜 중요한가요</b> — 제조 현장의 설비 제어 장비는 IT 자산 목록에서 빠지기 쉽습니다. 기본·예측 가능한 관리자 비밀번호는 가장 오래된 공격 경로인데, 실제 악용이 확인됐다는 점이 중요합니다.</p>
+    <p class="check">확인 포인트: 공장 설비와 건물 제어 장비까지 포함해 외부 노출 여부와 관리자 계정 설정을 점검하세요. IT 자산만이 아니라 설비 자산도 목록에 넣어야 합니다.</p>
+    <div class="kw"><div class="t">핵심 키워드</div><div class="chips"><span class="chip main">악용 취약점 4건</span><span class="chip mid">CAREL boss</span><span class="chip mid">1월 1일 기한</span><span class="chip">CISA KEV</span><span class="chip">약한 자격증명</span><span class="chip">설비 제어 장비</span></div></div>
+    <p class="src">출처: CISA 2026-12-29 · <a href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog">원문 보기 · CISA ›</a></p>
+  </section>
+  </div>
+
+  <footer>
+    CMMC·방산·사이버보안 데일리 · 권지연 큐레이션 · 평일 아침 발행<br>
+    공개된 뉴스와 공식 공지만 정리합니다. 회사 내부 정보는 포함하지 않습니다.<br>
+    <a href="../">지난 호 모아보기</a>
+  </footer>
+</div>
+</body>
+</html>
